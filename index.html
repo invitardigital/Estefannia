@@ -63,7 +63,7 @@
 
 
             <div class="pst_relative w_100">
-                <img class="w_100 no_touch " src="total2.webp">
+                <img class="w_100 no_touch " src="total.webp">
             </div>
 
 
@@ -72,34 +72,48 @@
 
 
 
-            <!--<div class="pst_absolute w_100" style="top: 45%">
+            <div class="pst_absolute w_100" style="top: 21%">
                 <center>
                     <div class="text-center m_0">
                         <div id="countdown" class="color_white fspx_20 font_lo"></div>
                     </div><br>
                 </center>
-            </div>-->
-            
-            
-    
-
-
-            
-            <div class="pst_absolute w_100" style="height: 150px; bottom: 28%;">
-                <center class="h_100" style="display: flex;">
-                    <a class="w_50 h_100 d_block" href="https://maps.app.goo.gl/fjEwMsP4qpcXa4Ui8" target="_blank"></a>
-                    <a class="w_50 h_100 d_block" href="https://maps.app.goo.gl/zSe7PfYYWhS45rLZ8" target="_blank"></a>
-               </center>
             </div>
+            
+            
 
 
-            <a class="pst_absolute w_100 hpx_150 d_block" style=" bottom: 3%;"
-            href="https://api.whatsapp.com/send?phone=XXXXXX&text=Hola,%20confirmo%20mi%20asistencia%20a%20tu%20evento" target="_blank"></a>
+                
+
+            <div class="pst_absolute w_100 hpx_150 d_block" style="top: 18%;" id="play"></div>
 
             
 
+
+
+
+
+            <a class="pst_absolute w_100 hpx_150 d_block" style=" bottom: 49%;"
+            href="https://maps.app.goo.gl/1Jmy7YqchbMQksoX8" target="_blank"></a>
     
+
          
+            <a class="pst_absolute w_100 hpx_150 d_block" style="bottom: 24%;"
+            href="https://api.whatsapp.com/send?phone=+5218125713088&text=Hola,%20confirmo%20mi%20asistencia%20a%20tu%20evento" target="_blank"></a>
+
+            
+
+
+
+
+
+    
+
+
+
+
+
+
 
   
         <footer class="bd-footer">
@@ -190,8 +204,8 @@ audio.loop = true;
 audio.volume = 0.5;
 
 
-/*
-var targetDate = new Date("May 30, 2026 20:00:00").getTime();
+
+var targetDate = new Date("Jul 27, 2026 20:00:00").getTime();
 var countdownTimer = countdown(
     targetDate,
     function(ts) {
@@ -218,7 +232,6 @@ var countdownTimer = countdown(
     },
     countdown.DAYS | countdown.HOURS | countdown.MINUTES | countdown.SECONDS
 );
-*/
 
 
 
@@ -372,7 +385,7 @@ const swiper = new Swiper('.swiper', {
 
 document.getElementById("sello").addEventListener("click", function() {
 
-    //audio.play();
+    audio.play();
 
     $('body').css('overflow-y', 'auto');
     document.querySelector(".protector").style.display = "none";
@@ -380,9 +393,9 @@ document.getElementById("sello").addEventListener("click", function() {
     $('#sound').find('img').attr('src', 'sound.svg');
     muted = !muted;
 
-    //$(window).scrollTop(0);
+    $(window).scrollTop(0);
 });
-//$(window).scrollTop(0);
+$(window).scrollTop(0);
 
 
 
